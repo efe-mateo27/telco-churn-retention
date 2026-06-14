@@ -1,0 +1,2 @@
+model,roc_auc,pr_auc,threshold
+logreg,0.8421349040274871,0.6343385058492537,0.5

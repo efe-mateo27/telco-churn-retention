@@ -1,0 +1,2 @@
+top_k,threshold,targeted_customers,expected_churners_in_target,assumed_save_rate,expected_saved_customers,expected_monthly_revenue_saved
+0.2,0.5352156048747717,1409,933.2498300287433,0.1,93.32498300287433,7624.151975910383
